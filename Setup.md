@@ -12,6 +12,6 @@ The easiest way to install Boss box on your machine is to add it to your local V
 
 ```vagrant box add jonathanbossenger/boss-box```
 
-No every time you set up a new instance of Boss box for a web project, it will simply import the base box from your local box list.
+Now every time you set up a new instance of Boss box for a web project, it will simply import the base box from your local box list.
 
 The initial box download is around 900mb at the time of this writing, so it could take up to half an hour depending on your internet connection.
